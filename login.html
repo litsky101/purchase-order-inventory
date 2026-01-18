@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Login - Inventory System</title>
+</head>
+<body class="login-body">
+    <div class="login-card">
+        <h2>System Login</h2>
+        <form id="login-form">
+            <input type="email" id="username" placeholder="Email" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <div class="login-controls">
+                <button type="submit">Login</button>
+                <a class="sign-up" href="signup.html">Sign Up</a>
+            </div>
+        </form>
+        <p id="login-error" style="color: red; display: none;">Invalid credentials!</p>
+    </div>
+
+    <script src="js/login.js"></script>
+</body>
+</html>

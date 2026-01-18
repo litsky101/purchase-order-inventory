@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Inventory Dashboard</title>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav-container">
+            <div class="navlinks">
+                <a href="index.html">Home</a>
+                <a href="inventory.html">Inventory</a>
+                <a href="orders.html">Orders</a>    
+            </div>
+            <div class="user-account">
+                <span>
+                    Hello <span id="user"></span>
+                </span>
+                <a id="logout" hidden href="login.html">Log Out</a>
+            </div>
+        </nav>
+
+        <script src="js/auth.js"></script>
+
+        <h2>Dashboard Summary</h2>
+        
+        <div class="main-container">
+            <div class="dashboard-grid">
+            <a href="inventory.html?filter=all" class="card-link">
+                <div class="card">
+                    <h3>Items</h3>
+                    <span id="total-items">0</span>
+                </div>
+            </a>
+
+            <a href="inventory.html?filter=belowMin"  class="card-link">
+                <div class="card warning">
+                    <h3>Below Minimum</h3>
+                    <span id="below-min-items">0</span>
+                </div>
+            </a>
+
+            <a href="inventory.html?filter=noQty" class="card-link">
+                <div class="card danger">
+                    <h3>No Qty Items</h3>
+                    <span id="no-qty-items">0</span>
+                </div>
+            </a>
+        </div>
+        <div class="dashboard-grid">
+            <a href="orders.html?orders=all" class="card-link">
+                <div class="card">
+                    <h3>Orders</h3>
+                    <span id="total-orders">0</span>
+                </div>
+            </a>
+
+            <a href="orders.html?orders=pending"  class="card-link">
+                <div class="card warning">
+                    <h3>Pending Orders</h3>
+                    <span id="pending-orders">0</span>
+                </div>
+            </a>
+        </div>
+        </div>
+    </div>
+    <script src="js/home.js"></script>
+</body>
+</html>

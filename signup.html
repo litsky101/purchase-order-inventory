@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Sign Up - Inventory System</title>
+</head>
+<body class="login-body">
+    <div class="login-card">
+        <h2>Create Account</h2>
+        <form id="signup-form">
+            <input type="email" id="signup-email" placeholder="Email" required>
+            <input type="password" id="signup-password" placeholder="Password" required>
+            
+            <select id="signup-role" required style="width: 100%; margin-bottom: 15px; padding: 10px; border-radius: 4px; border: 1px solid #ccc;">
+                <option value="" disabled selected>Select Role</option>
+                <option value="user">User (Staff)</option>
+                <option value="admin">Admin</option>
+            </select>
+
+            <div class="login-controls">
+                <button type="submit">Sign Up</button>
+                <a href="login.html" class="sign-up">Back to Login</a>
+            </div>
+        </form>
+        <p id="signup-message" style="display: none; margin-top: 10px;"></p>
+    </div>
+
+    <script src="js/signup.js"></script>
+</body>
+</html>
